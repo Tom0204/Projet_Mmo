@@ -28,6 +28,14 @@ dotnet test
 dotnet run --project src/Mmo.Server
 ```
 
+## Prototype réseau : deux capsules
+
+Un serveur et deux clients Unity qui se voient bouger : voir
+[docs/unity-deux-capsules.md](docs/unity-deux-capsules.md) (mise en place pas à pas).
+
+`dotnet build` copie automatiquement `Mmo.Shared.dll` dans `client/Assets/Plugins/` dès que le
+projet Unity existe. À relancer après toute modification de `Mmo.Shared`.
+
 ## Git LFS
 
 Les binaires (textures, modèles, sons, vidéos, polices, DLL…) passent par Git LFS,

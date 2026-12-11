@@ -13,4 +13,26 @@
     <RootNamespace>Mmo.Shared</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <!--
+      Même version que le paquet Unity installé par URL git (voir docs/unity-deux-capsules.md).
+      ⚠️ Changer l'une sans l'autre = risque d'incompatibilité client/serveur.
+    -->
+    <PackageReference Include="LiteNetLib" Version="2.1.5" />
+  </ItemGroup>
+
+  <!--
+    Après chaque build, copie Mmo.Shared.dll dans le projet Unity (client/Assets/Plugins/),
+    seulement si le projet Unity existe déjà. LiteNetLib n'est PAS copié : côté Unity il vient
+    du paquet officiel (sources), comme le recommande son auteur.
+  -->
+  <PropertyGroup>
+    <UnityPluginsDir>$(MSBuildThisFileDirectory)..\..\..\client\Assets\Plugins\</UnityPluginsDir>
+  </PropertyGroup>
+  <Target Name="CopyToUnity" AfterTargets="Build" Condition="Exists('$(MSBuildThisFileDirectory)..\..\..\client\Assets')">
+    <MakeDir Directories="$(UnityPluginsDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(UnityPluginsDir)" SkipUnchangedFiles="true" />
+    <Message Importance="high" Text="Mmo.Shared.dll copié dans $(UnityPluginsDir)" />
+  </Target>
+
 </Project>

@@ -139,3 +139,8 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# --- Projet MMO ---
+# Mmo.Shared.dll est un produit de build : `dotnet build` dans server/ le copie ici.
+# Son .meta reste versionné (il garde les réglages d'import du plugin).
+/[Aa]ssets/Plugins/Mmo.Shared.dll
