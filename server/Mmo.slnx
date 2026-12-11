@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mmo.Server/Mmo.Server.csproj" />
+    <Project Path="src/Mmo.Shared/Mmo.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mmo.Server.Tests/Mmo.Server.Tests.csproj" />
+    <Project Path="tests/Mmo.Shared.Tests/Mmo.Shared.Tests.csproj" />
+  </Folder>
+</Solution>

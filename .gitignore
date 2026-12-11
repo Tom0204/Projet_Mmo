@@ -1,0 +1,22 @@
+# Racine : fichiers système et d'éditeur seulement.
+# Unity -> client/.gitignore ; .NET -> server/.gitignore
+# (séparés car le modèle Unity ignore *.csproj, *.sln et *.slnx, ce qui casserait le serveur)
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Éditeurs
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# Secrets locaux (ne jamais commiter)
+.env
+*.env.local

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Code partagé serveur / client Unity.
+    netstandard2.1 + C# 9 : ce que Unity sait compiler et charger.
+    Le compilateur refusera donc toute syntaxe plus récente (namespaces "file-scoped",
+    global using, records struct, etc.). Ne pas monter LangVersion.
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Mmo.Shared</RootNamespace>
+  </PropertyGroup>
+
+</Project>
