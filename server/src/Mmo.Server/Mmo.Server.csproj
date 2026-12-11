@@ -16,4 +16,9 @@
     <ProjectReference Include="..\Mmo.Shared\Mmo.Shared.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- Réglages du serveur (port, vitesse…) : modifiables sans recompiler -->
+    <None Include="config\server.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
 </Project>
